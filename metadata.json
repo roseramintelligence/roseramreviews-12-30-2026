@@ -1,0 +1,6 @@
+{
+  "name": "Roseram Reviews — Accountability Files & SEO Review Suite",
+  "description": "Original software buyer guides and accountability audits for roseram.com/reviews and roseram.com/reviews/scams, featuring evergreen SEO anchor architecture, reader feedback datasets, and Git-ready source export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
